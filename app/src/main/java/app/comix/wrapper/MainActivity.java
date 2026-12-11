@@ -26,12 +26,12 @@ import java.util.HashSet;
 import java.util.Set;
 
 public class MainActivity extends Activity {
-    private static final String HOME = "https://comix.to/";
+    private static final String HOME = "https://comix.li/";
     private WebView webView;
 
     // Only these TOP-LEVEL navigation families are allowed.
     private static final Set<String> COMIX_HOSTS = new HashSet<>(Arrays.asList(
-            "comix.to", "comix.ws"
+            "comix.li", "comix.ws", "comix.st"
     ));
 
     private static final Set<String> GOOGLE_HOSTS = new HashSet<>(Arrays.asList(
